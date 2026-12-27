@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Level Studio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ff2638;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle, #421018, #090909 70%);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #ff2638;
+}
+
+.hero p {
+  color: #bbbbbb;
+  font-size: 17px;
+}
+
+.button {
+  margin-top: 30px;
+  background: #ed2035;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+h2 span {
+  color: #ff2638;
+}
+
+.game {
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 420px;
+}
+
+.game-art {
+  height: 190px;
+  background: linear-gradient(135deg, #4d101b, #100d12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 65px;
+}
+
+.game-info {
+  padding: 22px;
+}
+
+.game-info p {
+  color: #aaa;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.status {
+  color: #ff3345;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #292929;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NEXT LEVEL <span>STUDIO</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>LEVEL UP <span>YOUR WORLD</span></h1>
+  <p>We create games. We build worlds. We make adventures.</p>
+  <a href="#games" class="button">EXPLORE OUR GAMES</a>
+</div>
+
+<section id="games">
+  <h2>OUR <span>GAMES</span></h2>
+
+  <div class="game">
+    <div class="game-art">🚪</div>
+    <div class="game-info">
+      <h3>THE GATE | البوابة</h3>
+      <p>
+        Enter a mysterious world full of secrets
+        and adventures. Your journey starts here.
+      </p>
+      <div class="status">COMING SOON</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>ABOUT <span>US</span></h2>
+  <p>
+    Next Level Studio is an independent game
+    development project. Our mission is to create
+    unique gaming experiences.
+  </p>
+</section>
+
+<footer>
+  © 2026 NEXT LEVEL STUDIO. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
